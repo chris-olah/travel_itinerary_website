@@ -2,15 +2,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>&lt;APP NAME&gt; — &lt;TAGLINE&gt;</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>&lt;APP NAME&gt; | &lt;TAGLINE&gt;</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -20,233 +20,267 @@
     <a href="#" class="logo">&lt;APP LOGO&gt;</a>
 
     <nav class="nav-links">
-      <a href="#discover">Discover</a>
-      <a href="#my-trips">My Trips</a>
-      <a href="#inspiration">Inspiration</a>
+      <a href="#explore">Explore</a>
+      <a href="#categories">Categories</a>
+      <a href="#creators">Become a creator</a>
     </nav>
 
     <div class="nav-actions">
-      <a href="#my-trips" class="login-link">&lt;LOGIN / PROFILE&gt;</a>
-      <a href="#create-trip" class="button button-small">+ Create a trip</a>
+      <a href="#login" class="login-link">&lt;LOGIN&gt;</a>
+      <a href="#explore" class="button button-small">Explore trips</a>
     </div>
   </header>
 
 
   <main>
 
-    <!-- HERO SECTION -->
+    <!-- HERO -->
     <section class="hero">
       <div class="hero-content">
         <span class="eyebrow">&lt;HERO LABEL&gt;</span>
 
         <h1>
-          &lt;YOUR MAIN HEADLINE&gt;
-          <span>&lt;HIGHLIGHTED WORD&gt;</span>
+          &lt;YOUR NEXT ADVENTURE&gt;
+          <span>&lt;STARTS HERE&gt;</span>
         </h1>
 
         <p>
-          &lt;SHORT DESCRIPTION OF YOUR TRAVEL PLANNING APP AND WHAT MAKES IT DIFFERENT.&gt;
+          &lt;SHORT DESCRIPTION OF YOUR ITINERARY MARKETPLACE AND WHAT TRAVELERS CAN FIND HERE.&gt;
         </p>
 
         <div class="hero-buttons">
-          <a href="#create-trip" class="button">Start planning <span>↗</span></a>
-          <a href="#discover" class="text-button">Explore destinations →</a>
+          <a href="#explore" class="button">Explore itineraries <span>↗</span></a>
+          <a href="#creators" class="text-button">Sell your itinerary →</a>
         </div>
 
         <div class="hero-note">
-          <span class="sparkle">✳</span>
+          <span>✳</span>
           &lt;SHORT SUPPORTING MESSAGE&gt;
         </div>
       </div>
 
       <div class="hero-visual">
         <div class="hero-image image-placeholder">
-          <span>&lt;HERO IMAGE&gt;</span>
+          <span>&lt;HERO TRAVEL IMAGE&gt;</span>
         </div>
 
-        <div class="floating-card floating-card-top">
+        <div class="floating-card">
           <span class="floating-icon">✈</span>
           <div>
-            <strong>&lt;TRIP STATUS&gt;</strong>
-            <small>&lt;TRIP DETAIL&gt;</small>
-          </div>
-        </div>
-
-        <div class="floating-card floating-card-bottom">
-          <div class="avatar-stack">
-            <span>&lt;1&gt;</span>
-            <span>&lt;2&gt;</span>
-            <span>+</span>
-          </div>
-          <div>
-            <strong>&lt;TRAVELERS&gt;</strong>
-            <small>&lt;COLLABORATION DETAIL&gt;</small>
+            <strong>&lt;FEATURED DESTINATION&gt;</strong>
+            <small>&lt;SHORT TRIP DETAIL&gt;</small>
           </div>
         </div>
       </div>
     </section>
 
 
-    <!-- QUICK SEARCH -->
+    <!-- SEARCH -->
     <section class="search-section">
       <div class="search-box">
+
         <div class="search-item">
           <span class="search-icon">⌖</span>
           <div>
-            <small>WHERE TO?</small>
-            <strong>&lt;ENTER DESTINATION&gt;</strong>
+            <small>DESTINATION</small>
+            <strong>&lt;WHERE DO YOU WANT TO GO?&gt;</strong>
           </div>
         </div>
 
         <div class="search-divider"></div>
 
         <div class="search-item">
-          <span class="search-icon">▦</span>
+          <span class="search-icon">✳</span>
           <div>
-            <small>WHEN?</small>
-            <strong>&lt;SELECT DATES&gt;</strong>
+            <small>TRAVEL STYLE</small>
+            <strong>&lt;CHOOSE YOUR VIBE&gt;</strong>
           </div>
         </div>
 
-        <div class="search-divider"></div>
+        <a href="#explore" class="button search-button">Find itineraries →</a>
 
-        <div class="search-item">
-          <span class="search-icon">♧</span>
-          <div>
-            <small>WHO'S GOING?</small>
-            <strong>&lt;NUMBER OF TRAVELERS&gt;</strong>
-          </div>
-        </div>
-
-        <a href="#create-trip" class="button search-button">Find your trip →</a>
       </div>
     </section>
 
 
-    <!-- MY TRIPS -->
-    <section class="section trips-section" id="my-trips">
+    <!-- FEATURED ITINERARIES -->
+    <section class="section" id="explore">
+
       <div class="section-heading">
         <div>
-          <span class="eyebrow">YOUR LITTLE CORNER</span>
-          <h2>&lt;MY TRIPS HEADLINE&gt;</h2>
-          <p>&lt;SHORT DESCRIPTION OF THE USER'S TRIPS&gt;</p>
+          <span class="eyebrow">HANDPICKED FOR YOU</span>
+          <h2>&lt;FEATURED ITINERARIES&gt;</h2>
+          <p>&lt;SHORT DESCRIPTION OF THE FEATURED TRIPS&gt;</p>
         </div>
 
-        <a href="#create-trip" class="text-button">View all trips →</a>
+        <a href="#explore" class="text-button">View all itineraries →</a>
       </div>
 
-      <div class="trips-grid">
 
-        <!-- EXISTING TRIP CARD -->
-        <article class="trip-card">
-          <div class="trip-image image-placeholder">
-            <span>&lt;TRIP IMAGE&gt;</span>
-            <span class="trip-status">&lt;TRIP STATUS&gt;</span>
+      <div class="itinerary-grid">
+
+        <!-- ITINERARY 1 -->
+        <article class="itinerary-card">
+          <div class="card-image image-placeholder">
+            <span>&lt;ITINERARY IMAGE 1&gt;</span>
+            <span class="image-tag">&lt;CATEGORY&gt;</span>
           </div>
 
-          <div class="trip-info">
-            <div class="trip-location">
-              <span>⌖ &lt;DESTINATION&gt;</span>
-              <span>&lt;TRIP DURATION&gt;</span>
+          <div class="card-content">
+            <div class="card-location">⌖ &lt;DESTINATION&gt;</div>
+
+            <h3>&lt;ITINERARY TITLE&gt;</h3>
+
+            <p>&lt;SHORT DESCRIPTION OF THIS ITINERARY.&gt;</p>
+
+            <div class="card-details">
+              <span>◷ &lt;TRIP LENGTH&gt;</span>
+              <span>✦ &lt;TRIP STYLE&gt;</span>
             </div>
 
-            <h3>&lt;TRIP NAME&gt;</h3>
-
-            <p>&lt;TRAVEL DATES&gt; · &lt;NUMBER OF TRAVELERS&gt; travelers</p>
-
-            <div class="trip-footer">
-              <div class="avatar-stack">
-                <span>&lt;1&gt;</span>
-                <span>&lt;2&gt;</span>
-                <span>+</span>
+            <div class="card-footer">
+              <div>
+                <small>STARTING AT</small>
+                <strong>&lt;PRICE&gt;</strong>
               </div>
 
-              <a href="#create-trip" class="arrow-button" aria-label="Open trip">↗</a>
+              <a href="#itinerary-details" class="arrow-button">↗</a>
             </div>
           </div>
         </article>
 
 
-        <!-- CREATE TRIP CARD -->
-        <article class="create-trip-card" id="create-trip">
-          <div class="create-icon">＋</div>
-          <h3>&lt;CREATE TRIP HEADLINE&gt;</h3>
-          <p>&lt;INVITATION TO CREATE A NEW TRIP&gt;</p>
-          <a href="#create-trip" class="button button-dark">Create a trip →</a>
-          <div class="decorative-star star-one">✳</div>
-          <div class="decorative-star star-two">✦</div>
+        <!-- ITINERARY 2 -->
+        <article class="itinerary-card">
+          <div class="card-image image-placeholder">
+            <span>&lt;ITINERARY IMAGE 2&gt;</span>
+            <span class="image-tag">&lt;CATEGORY&gt;</span>
+          </div>
+
+          <div class="card-content">
+            <div class="card-location">⌖ &lt;DESTINATION&gt;</div>
+
+            <h3>&lt;ITINERARY TITLE&gt;</h3>
+
+            <p>&lt;SHORT DESCRIPTION OF THIS ITINERARY.&gt;</p>
+
+            <div class="card-details">
+              <span>◷ &lt;TRIP LENGTH&gt;</span>
+              <span>✦ &lt;TRIP STYLE&gt;</span>
+            </div>
+
+            <div class="card-footer">
+              <div>
+                <small>STARTING AT</small>
+                <strong>&lt;PRICE&gt;</strong>
+              </div>
+
+              <a href="#itinerary-details" class="arrow-button">↗</a>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- ITINERARY 3 -->
+        <article class="itinerary-card">
+          <div class="card-image image-placeholder">
+            <span>&lt;ITINERARY IMAGE 3&gt;</span>
+            <span class="image-tag">&lt;CATEGORY&gt;</span>
+          </div>
+
+          <div class="card-content">
+            <div class="card-location">⌖ &lt;DESTINATION&gt;</div>
+
+            <h3>&lt;ITINERARY TITLE&gt;</h3>
+
+            <p>&lt;SHORT DESCRIPTION OF THIS ITINERARY.&gt;</p>
+
+            <div class="card-details">
+              <span>◷ &lt;TRIP LENGTH&gt;</span>
+              <span>✦ &lt;TRIP STYLE&gt;</span>
+            </div>
+
+            <div class="card-footer">
+              <div>
+                <small>STARTING AT</small>
+                <strong>&lt;PRICE&gt;</strong>
+              </div>
+
+              <a href="#itinerary-details" class="arrow-button">↗</a>
+            </div>
+          </div>
         </article>
 
       </div>
     </section>
 
 
-    <!-- DESTINATIONS -->
-    <section class="section destinations-section" id="discover">
+    <!-- CATEGORIES -->
+    <section class="section categories-section" id="categories">
+
       <div class="section-heading">
         <div>
-          <span class="eyebrow">A LITTLE WANDERLUST</span>
-          <h2>&lt;DESTINATION SECTION HEADLINE&gt;</h2>
-          <p>&lt;SHORT DESCRIPTION OF DESTINATIONS TO EXPLORE&gt;</p>
+          <span class="eyebrow">FIND YOUR KIND OF TRIP</span>
+          <h2>&lt;EXPLORE BY TRAVEL STYLE&gt;</h2>
+          <p>&lt;SHORT DESCRIPTION OF THE DIFFERENT TRAVEL CATEGORIES&gt;</p>
         </div>
-
-        <a href="#discover" class="text-button">Explore all →</a>
       </div>
 
-      <div class="destination-grid">
+      <div class="category-grid">
 
-        <article class="destination-card destination-large">
-          <div class="destination-image image-placeholder">
-            <span>&lt;DESTINATION IMAGE 1&gt;</span>
-          </div>
-          <div class="destination-overlay">
-            <span>&lt;COUNTRY / REGION&gt;</span>
-            <h3>&lt;DESTINATION NAME&gt;</h3>
-            <p>&lt;SHORT DESTINATION DESCRIPTION&gt;</p>
-          </div>
-        </article>
+        <a href="#explore" class="category-card category-pink">
+          <span class="category-icon">♡</span>
+          <h3>&lt;CATEGORY 1&gt;</h3>
+          <p>&lt;SHORT DESCRIPTION&gt;</p>
+          <span class="category-arrow">↗</span>
+        </a>
 
-        <article class="destination-card">
-          <div class="destination-image image-placeholder">
-            <span>&lt;DESTINATION IMAGE 2&gt;</span>
-          </div>
-          <div class="destination-overlay">
-            <span>&lt;COUNTRY / REGION&gt;</span>
-            <h3>&lt;DESTINATION NAME&gt;</h3>
-            <p>&lt;SHORT DESCRIPTION&gt;</p>
-          </div>
-        </article>
+        <a href="#explore" class="category-card category-yellow">
+          <span class="category-icon">✈</span>
+          <h3>&lt;CATEGORY 2&gt;</h3>
+          <p>&lt;SHORT DESCRIPTION&gt;</p>
+          <span class="category-arrow">↗</span>
+        </a>
 
-        <article class="destination-card">
-          <div class="destination-image image-placeholder">
-            <span>&lt;DESTINATION IMAGE 3&gt;</span>
-          </div>
-          <div class="destination-overlay">
-            <span>&lt;COUNTRY / REGION&gt;</span>
-            <h3>&lt;DESTINATION NAME&gt;</h3>
-            <p>&lt;SHORT DESCRIPTION&gt;</p>
-          </div>
-        </article>
+        <a href="#explore" class="category-card category-green">
+          <span class="category-icon">☀</span>
+          <h3>&lt;CATEGORY 3&gt;</h3>
+          <p>&lt;SHORT DESCRIPTION&gt;</p>
+          <span class="category-arrow">↗</span>
+        </a>
+
+        <a href="#explore" class="category-card category-lavender">
+          <span class="category-icon">✦</span>
+          <h3>&lt;CATEGORY 4&gt;</h3>
+          <p>&lt;SHORT DESCRIPTION&gt;</p>
+          <span class="category-arrow">↗</span>
+        </a>
 
       </div>
     </section>
 
 
-    <!-- INSPIRATION -->
-    <section class="inspiration-section" id="inspiration">
-      <div class="inspiration-content">
-        <span class="eyebrow">&lt;INSPIRATION LABEL&gt;</span>
-        <h2>&lt;INSPIRATION HEADLINE&gt;</h2>
-        <p>&lt;A SHORT MESSAGE ABOUT FINDING IDEAS, BUILDING ITINERARIES, OR DISCOVERING NEW PLACES.&gt;</p>
-        <a href="#create-trip" class="button button-dark">Get inspired →</a>
+    <!-- CREATOR CTA -->
+    <section class="creator-section" id="creators">
+
+      <div class="creator-content">
+        <span class="eyebrow">&lt;CREATOR SECTION LABEL&gt;</span>
+
+        <h2>&lt;TURN YOUR TRAVELS INTO SOMETHING MORE.&gt;</h2>
+
+        <p>
+          &lt;INVITE TRAVELERS TO SHARE THEIR EXPERIENCES AND SELL THEIR OWN ITINERARIES.&gt;
+        </p>
+
+        <a href="#creator-signup" class="button button-dark">
+          Become a creator →
+        </a>
       </div>
 
-      <div class="inspiration-decoration">
-        <div class="decoration-circle"></div>
-        <span class="decoration-star">✳</span>
-        <span class="decoration-plane">✈</span>
-        <span class="decoration-text">&lt;SHORT PHRASE&gt;</span>
+      <div class="creator-visual image-placeholder">
+        <span>&lt;CREATOR / TRAVEL IMAGE&gt;</span>
       </div>
+
     </section>
 
   </main>
@@ -254,17 +288,18 @@
 
   <!-- FOOTER -->
   <footer class="footer">
+
     <div class="footer-top">
       <div>
-        <a href="#" class="logo">&lt;WEBSITE/APP NAME&gt;</a>
+        <a href="#" class="logo">&lt;APP LOGO&gt;</a>
         <p>&lt;SHORT BRAND TAGLINE&gt;</p>
       </div>
 
       <div class="footer-links">
-        <a href="#discover">Discover</a>
-        <a href="#my-trips">My Trips</a>
-        <a href="#inspiration">Inspiration</a>
-        <a href="#">&lt;CONTACT / SOCIAL&gt;</a>
+        <a href="#explore">Explore</a>
+        <a href="#categories">Categories</a>
+        <a href="#creators">Become a creator</a>
+        <a href="#">&lt;CONTACT&gt;</a>
       </div>
     </div>
 
@@ -272,6 +307,7 @@
       <span>© &lt;YEAR&gt; &lt;APP NAME&gt;</span>
       <span>&lt;FOOTER MESSAGE&gt;</span>
     </div>
+
   </footer>
 
 </body>
