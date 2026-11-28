@@ -1,0 +1,951 @@
+
+/* ==============================
+   GLOBAL STYLES
+============================== */
+
+:root {
+  --coral: #fa705e;
+  --coral-dark: #e85f50;
+  --pink: #ffe8df;
+  --yellow: #ffda7a;
+  --green: #dcebc9;
+  --green-dark: #526b4c;
+  --cream: #fffaf3;
+  --white: #ffffff;
+  --dark: #29372f;
+  --muted: #7e857d;
+  --border: #eee9e0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--dark);
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3,
+.logo {
+  font-family: "Outfit", sans-serif;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+
+/* ==============================
+   REUSABLE ELEMENTS
+============================== */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--coral);
+  color: var(--white);
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.button:hover {
+  background: var(--coral-dark);
+  transform: translateY(-3px);
+}
+
+.button-small {
+  padding: 11px 19px;
+  font-size: 13px;
+}
+
+.button-dark {
+  background: var(--dark);
+}
+
+.button-dark:hover {
+  background: #405247;
+}
+
+.text-button {
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.text-button:hover {
+  color: var(--coral);
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--coral-dark);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 13px;
+}
+
+.image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(135deg, rgba(255, 232, 223, 0.95), rgba(220, 235, 201, 0.95));
+  border: 1px dashed rgba(41, 55, 47, 0.25);
+  color: var(--green-dark);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: center;
+  overflow: hidden;
+}
+
+
+/* ==============================
+   NAVIGATION
+============================== */
+
+.navbar {
+  width: 100%;
+  max-width: 1280px;
+  margin: auto;
+  padding: 23px 45px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: var(--coral);
+  letter-spacing: -1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a,
+.login-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: #606960;
+  transition: 0.2s ease;
+}
+
+.nav-links a:hover,
+.login-link:hover {
+  color: var(--coral);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+
+/* ==============================
+   HERO
+============================== */
+
+.hero {
+  max-width: 1280px;
+  margin: auto;
+  padding: 65px 45px 85px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.hero-content {
+  max-width: 540px;
+}
+
+.hero h1 {
+  font-size: clamp(44px, 5vw, 68px);
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.hero h1 span {
+  color: var(--coral);
+}
+
+.hero-content > p {
+  max-width: 440px;
+  font-size: 16px;
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  flex-wrap: wrap;
+}
+
+.hero-note {
+  margin-top: 35px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sparkle {
+  color: var(--coral);
+  font-size: 18px;
+  margin-right: 8px;
+}
+
+.hero-visual {
+  position: relative;
+  padding: 20px;
+}
+
+.hero-image {
+  height: 440px;
+  width: 100%;
+  border-radius: 180px 180px 35px 35px;
+}
+
+.floating-card {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--white);
+  padding: 14px 18px;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(41, 55, 47, 0.10);
+}
+
+.floating-card strong,
+.floating-card small {
+  display: block;
+}
+
+.floating-card strong {
+  font-size: 12px;
+}
+
+.floating-card small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.floating-icon {
+  width: 38px;
+  height: 38px;
+  background: var(--pink);
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  color: var(--coral);
+}
+
+.floating-card-top {
+  top: 75px;
+  left: -20px;
+}
+
+.floating-card-bottom {
+  bottom: 55px;
+  right: -20px;
+}
+
+.avatar-stack {
+  display: flex;
+  align-items: center;
+}
+
+.avatar-stack span {
+  width: 29px;
+  height: 29px;
+  margin-left: -7px;
+  border: 2px solid var(--white);
+  background: var(--yellow);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.avatar-stack span:first-child {
+  margin-left: 0;
+}
+
+
+/* ==============================
+   SEARCH BAR
+============================== */
+
+.search-section {
+  max-width: 1180px;
+  padding: 0 35px;
+  margin: -10px auto 80px;
+}
+
+.search-box {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 20px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 15px 40px rgba(41, 55, 47, 0.05);
+}
+
+.search-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex: 1;
+}
+
+.search-icon {
+  width: 42px;
+  height: 42px;
+  background: var(--pink);
+  color: var(--coral);
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+}
+
+.search-item small,
+.search-item strong {
+  display: block;
+}
+
+.search-item small {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.search-item strong {
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.search-divider {
+  width: 1px;
+  height: 35px;
+  background: var(--border);
+}
+
+.search-button {
+  white-space: nowrap;
+}
+
+
+/* ==============================
+   GENERAL SECTIONS
+============================== */
+
+.section {
+  max-width: 1280px;
+  margin: auto;
+  padding: 35px 45px 90px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 32px;
+}
+
+.section-heading h2 {
+  font-size: 35px;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  margin-bottom: 9px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.section-heading > a {
+  margin-bottom: 7px;
+  white-space: nowrap;
+}
+
+
+/* ==============================
+   MY TRIPS
+============================== */
+
+.trips-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.trip-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  overflow: hidden;
+  transition: 0.25s ease;
+}
+
+.trip-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(41, 55, 47, 0.08);
+}
+
+.trip-image {
+  height: 215px;
+  position: relative;
+}
+
+.trip-status {
+  position: absolute;
+  top: 17px;
+  right: 17px;
+  background: var(--green);
+  color: var(--green-dark);
+  padding: 7px 12px;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.trip-info {
+  padding: 22px;
+}
+
+.trip-location {
+  display: flex;
+  justify-content: space-between;
+  color: var(--coral-dark);
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.trip-info h3 {
+  font-size: 23px;
+  margin-bottom: 4px;
+}
+
+.trip-info p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.trip-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.arrow-button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--pink);
+  color: var(--coral);
+  transition: 0.2s ease;
+}
+
+.arrow-button:hover {
+  background: var(--coral);
+  color: var(--white);
+}
+
+
+/* ==============================
+   CREATE TRIP CARD
+============================== */
+
+.create-trip-card {
+  position: relative;
+  background: var(--yellow);
+  border-radius: 22px;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: hidden;
+  min-height: 390px;
+}
+
+.create-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.6);
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.create-trip-card h3 {
+  font-size: 28px;
+  max-width: 280px;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.create-trip-card p {
+  color: #6f674e;
+  font-size: 13px;
+  max-width: 280px;
+  margin-bottom: 25px;
+}
+
+.create-trip-card .button {
+  position: relative;
+  z-index: 2;
+}
+
+.decorative-star {
+  position: absolute;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.star-one {
+  font-size: 100px;
+  right: 30px;
+  top: 25px;
+}
+
+.star-two {
+  font-size: 65px;
+  right: 85px;
+  bottom: 25px;
+}
+
+
+/* ==============================
+   DESTINATIONS
+============================== */
+
+.destinations-section {
+  padding-top: 20px;
+}
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 20px;
+}
+
+.destination-card {
+  position: relative;
+  height: 360px;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.destination-image {
+  width: 100%;
+  height: 100%;
+}
+
+.destination-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 60px 22px 22px;
+  color: var(--dark);
+  background: linear-gradient(
+    to top,
+    rgba(255, 250, 243, 0.95),
+    rgba(255, 250, 243, 0)
+  );
+}
+
+.destination-overlay span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--coral-dark);
+}
+
+.destination-overlay h3 {
+  font-size: 25px;
+  margin: 4px 0;
+}
+
+.destination-overlay p {
+  font-size: 11px;
+  color: #586057;
+}
+
+
+/* ==============================
+   INSPIRATION
+============================== */
+
+.inspiration-section {
+  max-width: 1190px;
+  margin: 10px auto 90px;
+  padding: 55px 65px;
+  background: var(--pink);
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  overflow: hidden;
+  position: relative;
+}
+
+.inspiration-content {
+  max-width: 500px;
+  position: relative;
+  z-index: 2;
+}
+
+.inspiration-content h2 {
+  font-size: 39px;
+  line-height: 1.15;
+  letter-spacing: -1px;
+  margin-bottom: 15px;
+}
+
+.inspiration-content p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.inspiration-decoration {
+  position: relative;
+  width: 300px;
+  height: 230px;
+  flex-shrink: 0;
+}
+
+.decoration-circle {
+  width: 205px;
+  height: 205px;
+  border-radius: 50%;
+  background: var(--yellow);
+  position: absolute;
+  right: 20px;
+  top: 10px;
+}
+
+.decoration-star {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 65px;
+  color: var(--coral);
+}
+
+.decoration-plane {
+  position: absolute;
+  top: 75px;
+  left: 10px;
+  font-size: 70px;
+  transform: rotate(-15deg);
+  color: var(--green-dark);
+}
+
+.decoration-text {
+  position: absolute;
+  bottom: 15px;
+  right: 0;
+  background: var(--white);
+  padding: 12px 18px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  transform: rotate(-5deg);
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+  background: #f4f0e7;
+  padding: 45px max(45px, calc((100% - 1190px) / 2));
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding-bottom: 35px;
+}
+
+.footer-top p {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  font-size: 12px;
+  font-weight: 600;
+  color: #606960;
+}
+
+.footer-links a:hover {
+  color: var(--coral);
+}
+
+.footer-bottom {
+  border-top: 1px solid #e5dfd4;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 900px) {
+
+  .navbar {
+    padding: 20px 25px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .hero {
+    padding: 50px 30px 75px;
+    gap: 35px;
+  }
+
+  .hero-image {
+    height: 360px;
+  }
+
+  .section {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .search-box {
+    flex-wrap: wrap;
+  }
+
+  .search-item {
+    min-width: 25%;
+  }
+
+  .destination-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .destination-large {
+    grid-column: span 2;
+  }
+
+  .inspiration-section {
+    margin-left: 25px;
+    margin-right: 25px;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .navbar {
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 18px 20px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    border-top: 1px solid var(--border);
+    padding-top: 15px;
+  }
+
+  .nav-actions {
+    gap: 10px;
+  }
+
+  .login-link {
+    display: none;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 45px 22px 70px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero-visual {
+    padding: 10px 20px;
+  }
+
+  .hero-image {
+    height: 330px;
+  }
+
+  .floating-card-top {
+    left: -5px;
+  }
+
+  .floating-card-bottom {
+    right: -5px;
+  }
+
+  .search-section {
+    padding: 0 20px;
+    margin-bottom: 55px;
+  }
+
+  .search-box {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 22px;
+  }
+
+  .search-divider {
+    width: 100%;
+    height: 1px;
+  }
+
+  .search-item {
+    padding: 5px 0;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+
+  .section {
+    padding: 25px 22px 65px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .section-heading h2 {
+    font-size: 30px;
+  }
+
+  .trips-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .create-trip-card {
+    min-height: 320px;
+    padding: 35px;
+  }
+
+  .destination-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-large {
+    grid-column: auto;
+  }
+
+  .destination-card {
+    height: 320px;
+  }
+
+  .inspiration-section {
+    margin: 0 20px 65px;
+    padding: 40px 28px;
+  }
+
+  .inspiration-content h2 {
+    font-size: 32px;
+  }
+
+  .inspiration-decoration {
+    display: none;
+  }
+
+  .footer {
+    padding: 35px 22px;
+  }
+
+  .footer-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .footer-links {
+    gap: 15px 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+}
